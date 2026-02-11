@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { motion } from 'framer-motion'
 import { useLanguage } from '../LanguageContext'
 import './Home.css'
+import photo from '../assets/photo1.jpeg'
 
 const Home = () => {
   const [hearts, setHearts] = useState([])
@@ -86,7 +87,7 @@ const Home = () => {
         >
           <div className="image-frame">
             <div className="image-placeholder">
-                <img src="/images/photo1.jpeg" alt="Our Wedding" />
+                <img src={photo} alt="Our Wedding" />
             </div>
             <div className="frame-decoration"></div>
           </div>

@@ -1,7 +1,22 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { useLanguage } from '../LanguageContext'
-import './Memories.css'
+import img2020 from '../assets/2020.jpeg'
+import img2021 from '../assets/2021.jpeg'
+import img2022 from '../assets/2022.jpeg'
+import img2023 from '../assets/2023.jpeg'
+import img2024 from '../assets/2024.jpeg'
+import img2025 from '../assets/2025.jpeg'
+import './Memories.css' 
+
+const yearImages = {
+  '2020': img2020,
+  '2021': img2021,
+  '2022': img2022,
+  '2023': img2023,
+  '2024': img2024,
+  '2025': img2025,
+}
 
 const Memories = () => {
   const { language } = useLanguage()
@@ -92,8 +107,8 @@ const Memories = () => {
           >
             <div className="memory-image-wrapper">
               <div className="memory-placeholder">
-                <img src={`/images/${memory.year}.jpeg`} alt={memory.title} />
-            </div>
+                <img src={yearImages[memory.year]} alt={memory.title} />
+              </div>
             </div>
             <div className="memory-content">
               <div className="memory-year">{memory.year}</div>
