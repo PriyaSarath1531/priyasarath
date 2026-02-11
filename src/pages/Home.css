@@ -1,0 +1,415 @@
+.home-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 2rem 2rem;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffe0e6 0%, #fff8f0 25%, #ffe0e6 50%, #fff8f0 75%, #ffe0e6 100%);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+}
+
+@media (max-width: 1024px) {
+  .home-container {
+    padding: 120px 1.5rem 1.5rem;
+  }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.floating-hearts {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.heart {
+  position: absolute;
+  color: var(--primary-pink);
+  user-select: none;
+}
+
+.home-content {
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+  z-index: 1;
+  position: relative;
+}
+
+.anniversary-badge {
+  margin-bottom: 3rem;
+  display: inline-block;
+  width: 100%;
+}
+
+.badge-text {
+  display: block;
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--primary-pink), var(--primary-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-family: 'Dancing Script', cursive;
+  text-shadow: 0 0 30px rgba(255, 107, 157, 0.3);
+  line-height: 1;
+}
+
+.badge-label {
+  display: block;
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  color: var(--dark-pink);
+  font-weight: 600;
+  margin-top: 0.5rem;
+  letter-spacing: clamp(1px, 0.5vw, 3px);
+}
+
+.main-image-container {
+  margin: 3rem 0;
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.image-frame {
+  position: relative;
+  display: inline-block;
+  padding: 15px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.9), rgba(255, 240, 245, 0.9));
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(255, 107, 157, 0.3);
+  max-width: 100%;
+}
+
+.image-placeholder {
+  width: 100%;
+  max-width: 500px;
+  background: linear-gradient(135deg, var(--light-pink), #fff);
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.image-placeholder img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  display: block;
+}
+
+.placeholder-content {
+  text-align: center;
+  z-index: 2;
+}
+
+.placeholder-icon {
+  font-size: 4rem;
+  display: block;
+  margin-bottom: 1rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.placeholder-text {
+  font-size: 1.2rem;
+  color: var(--dark-pink);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.placeholder-hint {
+  font-size: 0.9rem;
+  color: var(--primary-pink);
+  font-style: italic;
+}
+
+.frame-decoration {
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  right: -5px;
+  bottom: -5px;
+  background: linear-gradient(45deg, var(--primary-pink), var(--primary-gold), var(--primary-pink));
+  border-radius: 20px;
+  z-index: -1;
+  opacity: 0.3;
+  animation: rotate 3s linear infinite;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.names-container {
+  margin: 3rem 0;
+}
+
+.name {
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--primary-pink), var(--primary-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin: 1rem 0;
+  text-shadow: 0 0 40px rgba(255, 107, 157, 0.2);
+  word-wrap: break-word;
+}
+
+.name-first {
+  animation: slideInLeft 1s ease-out 0.6s both;
+}
+
+.name-second {
+  animation: slideInRight 1s ease-out 0.8s both;
+}
+
+.hearts-divider {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.heart-icon {
+  font-size: 2rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.heart-icon:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.heart-icon:nth-child(3) {
+  animation-delay: 0.8s;
+}
+
+.celebration-text {
+  margin: 3rem 0;
+}
+
+.celebration-main {
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  color: var(--dark-pink);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-family: 'Dancing Script', cursive;
+  padding: 0 1rem;
+}
+
+.celebration-date {
+  font-size: clamp(1rem, 2vw, 1.3rem);
+  color: var(--primary-pink);
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.sparkles {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.sparkle {
+  font-size: 2rem;
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+.sparkle:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.sparkle:nth-child(3) {
+  animation-delay: 0.8s;
+}
+
+.sparkle:nth-child(4) {
+  animation-delay: 1.2s;
+}
+
+.sparkle:nth-child(5) {
+  animation-delay: 1.6s;
+}
+
+.scroll-indicator {
+  margin-top: 4rem;
+  color: var(--primary-pink);
+  font-weight: 500;
+}
+
+.scroll-arrow {
+  font-size: 2rem;
+  margin-top: 0.5rem;
+  animation: float 2s ease-in-out infinite;
+}
+
+@media (max-width: 768px) {
+  .home-container {
+    padding: 100px 1rem 1rem;
+  }
+
+  .home-content {
+    max-width: 100%;
+  }
+
+  .anniversary-badge {
+    margin-bottom: 2rem;
+  }
+
+  .badge-text {
+    font-size: clamp(2.5rem, 12vw, 4rem);
+  }
+
+  .badge-label {
+    font-size: clamp(0.9rem, 3vw, 1.2rem);
+  }
+  
+  .main-image-container {
+    margin: 2rem 0;
+  }
+
+  .image-frame {
+    padding: 10px;
+    max-width: calc(100% - 2rem);
+  }
+
+  .image-placeholder {
+    max-width: 720px;
+    width: 100%;
+    max-height: 1280px;
+  }
+
+  .image-placeholder img {
+    width: 100%;
+    height: auto;
+    max-height: 1280px;
+    object-fit: contain;
+  }
+  
+  .names-container {
+    margin: 2rem 0;
+  }
+
+  .name {
+    font-size: clamp(2rem, 8vw, 3rem);
+    margin: 0.5rem 0;
+  }
+
+  .hearts-divider {
+    margin: 1rem 0;
+    gap: 0.5rem;
+  }
+
+  .heart-icon {
+    font-size: 1.5rem;
+  }
+
+  .celebration-text {
+    margin: 2rem 0;
+  }
+
+  .celebration-main {
+    font-size: clamp(1.1rem, 4vw, 1.5rem);
+    padding: 0 0.5rem;
+  }
+  
+  .celebration-date {
+    font-size: clamp(0.9rem, 3vw, 1.1rem);
+  }
+
+  .sparkles {
+    gap: 0.5rem;
+  }
+
+  .sparkle {
+    font-size: 1.5rem;
+  }
+
+  .scroll-indicator {
+    margin-top: 2rem;
+    font-size: 0.9rem;
+  }
+
+  .scroll-arrow {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-container {
+    padding: 90px 0.75rem 0.75rem;
+  }
+
+  .image-frame {
+    padding: 8px;
+    border-radius: 15px;
+  }
+
+  .image-placeholder {
+    max-width: 720px;
+    width: 100%;
+    max-height: 1280px;
+    border-radius: 10px;
+  }
+
+  .image-placeholder img {
+    width: 100%;
+    height: auto;
+    max-height: 1280px;
+    object-fit: contain;
+  }
+
+  .image-placeholder img {
+    border-radius: 8px;
+  }
+
+  .badge-text {
+    font-size: clamp(2rem, 15vw, 3rem);
+  }
+
+  .name {
+    font-size: clamp(1.8rem, 10vw, 2.5rem);
+  }
+
+  .celebration-main {
+    font-size: clamp(1rem, 5vw, 1.3rem);
+  }
+
+  .hearts-divider {
+    gap: 0.3rem;
+  }
+
+  .heart-icon {
+    font-size: 1.2rem;
+  }
+}

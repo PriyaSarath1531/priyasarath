@@ -1,0 +1,213 @@
+.memories-container {
+  min-height: 100vh;
+  padding: 120px 2rem 4rem;
+  background: linear-gradient(180deg, #fff8f0 0%, #ffe0e6 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.memories-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(circle at 20% 50%, rgba(255, 107, 157, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(212, 175, 55, 0.1) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.memories-header {
+  text-align: center;
+  margin-bottom: 4rem;
+  position: relative;
+  z-index: 1;
+}
+
+.page-title {
+  font-family: 'Dancing Script', cursive;
+  font-size: 4rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, var(--primary-pink), var(--primary-gold));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+}
+
+.page-subtitle {
+  font-size: 1.3rem;
+  color: var(--dark-pink);
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.title-decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.decoration-heart {
+  font-size: 1.5rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.decoration-line {
+  width: 100px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--primary-pink), transparent);
+}
+
+.memories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.memory-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(255, 107, 157, 0.2);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+}
+
+.memory-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 107, 157, 0.1), transparent);
+  transition: left 0.6s ease;
+  z-index: 2;
+}
+
+.memory-card:hover::before {
+  left: 100%;
+}
+
+.memory-card:hover {
+  box-shadow: 0 20px 50px rgba(255, 107, 157, 0.4);
+}
+
+.memory-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.memory-placeholder {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--light-pink), #fff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 3px solid var(--primary-pink);
+}
+
+.memory-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.memory-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.memory-hint {
+  color: var(--dark-pink);
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.memory-content {
+  padding: 1.5rem;
+  text-align: center;
+  position: relative;
+}
+
+.memory-year {
+  font-size: 0.9rem;
+  color: var(--primary-pink);
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 0.5rem;
+}
+
+.memory-title {
+  font-size: 1.5rem;
+  color: var(--dark-pink);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  font-family: 'Dancing Script', cursive;
+}
+
+.memory-heart {
+  font-size: 1.5rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.memory-shine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, transparent 30%, rgba(255, 255, 255, 0.3) 50%, transparent 70%);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.memory-card:hover .memory-shine {
+  opacity: 1;
+  animation: shimmer 2s infinite;
+}
+
+.memories-footer-text {
+  text-align: center;
+  margin-top: 5rem;
+  font-size: 1.5rem;
+  color: var(--dark-pink);
+  font-weight: 500;
+  font-family: 'Dancing Script', cursive;
+}
+
+.footer-heart {
+  font-size: 2rem;
+  display: inline-block;
+  margin-left: 1rem;
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2.5rem;
+  }
+  
+  .memories-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .memory-image-wrapper {
+    height: 250px;
+  }
+}

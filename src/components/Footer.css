@@ -1,0 +1,137 @@
+.footer {
+  background: linear-gradient(135deg, var(--dark-pink) 0%, var(--primary-pink) 100%);
+  padding: 3rem 2rem;
+  margin-top: 4rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--primary-gold), transparent);
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-hearts {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.footer-heart {
+  font-size: 2.5rem;
+  animation: pulse 2s ease-in-out infinite;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.3));
+}
+
+.footer-heart:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.footer-heart:nth-child(3) {
+  animation-delay: 0.8s;
+}
+
+.footer-text {
+  color: white;
+  margin-bottom: 2rem;
+}
+
+.footer-message {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  font-family: 'Dancing Script', cursive;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.footer-names {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  font-family: 'Dancing Script', cursive;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  color: var(--primary-gold);
+}
+
+.footer-date {
+  font-size: 1rem;
+  font-weight: 400;
+  opacity: 0.9;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+}
+
+.footer-decoration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.footer-line {
+  width: 100px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.footer-icon {
+  font-size: 2rem;
+  animation: pulse 2s ease-in-out infinite;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.5));
+}
+
+.footer-love {
+  margin-top: 2rem;
+}
+
+.footer-love p {
+  font-size: 1.5rem;
+  color: white;
+  font-weight: 600;
+  font-family: 'Dancing Script', cursive;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 2rem 1rem;
+  }
+  
+  .footer-message {
+    font-size: 1.1rem;
+  }
+  
+  .footer-names {
+    font-size: 1.4rem;
+  }
+  
+  .footer-date {
+    font-size: 0.9rem;
+  }
+  
+  .footer-heart {
+    font-size: 2rem;
+  }
+  
+  .footer-icon {
+    font-size: 1.5rem;
+  }
+  
+  .footer-love p {
+    font-size: 1.2rem;
+  }
+}
